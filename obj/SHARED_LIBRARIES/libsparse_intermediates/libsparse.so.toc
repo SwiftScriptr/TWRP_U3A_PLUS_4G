@@ -1,0 +1,117 @@
+ 0x0000000e (SONAME)                     Library soname: [libsparse.so]
+  
+Symbol   contains 113 entries:
+Num:   Type Bind Vis Ndx Name
+0:   NOTYPE LOCAL DEFAULT UND
+1:   FUNC GLOBAL DEFAULT UND __cxa_finalize@LIBC (2)
+2:   FUNC GLOBAL DEFAULT UND __cxa_atexit@LIBC (2)
+3:   FUNC GLOBAL DEFAULT UND __register_atfork@LIBC (2)
+4:   FUNC GLOBAL DEFAULT UND raise@LIBC (2)
+5:   FUNC GLOBAL DEFAULT UND calloc@LIBC (2)
+6:   FUNC GLOBAL DEFAULT UND free@LIBC (2)
+7:   FUNC GLOBAL DEFAULT UND malloc@LIBC (2)
+8:   FUNC GLOBAL DEFAULT UND strcmp@LIBC (2)
+9:   FUNC GLOBAL DEFAULT UND strdup@LIBC (2)
+10:   FUNC GLOBAL DEFAULT UND __errno@LIBC (2)
+11:   FUNC GLOBAL DEFAULT UND __open_2@LIBC (2)
+12:   FUNC GLOBAL DEFAULT UND __stack_chk_fail@LIBC (2)
+13:   OBJECT GLOBAL DEFAULT UND __stack_chk_guard@LIBC (2)
+14:   FUNC GLOBAL DEFAULT UND close@LIBC (2)
+15:   FUNC GLOBAL DEFAULT UND fprintf@LIBC (2)
+16:   FUNC GLOBAL DEFAULT UND ftruncate64@LIBC (2)
+17:   FUNC GLOBAL DEFAULT UND __vsnprintf_chk@LIBC (2)
+18:   FUNC GLOBAL DEFAULT UND gzclose
+19:   FUNC GLOBAL DEFAULT UND gzdopen
+20:   FUNC GLOBAL DEFAULT UND dladdr@LIBC (4)
+21:   FUNC GLOBAL DEFAULT UND gzerror
+22:   FUNC GLOBAL DEFAULT UND dl_iterate_phdr@LIBC (4)
+23:   FUNC GLOBAL DEFAULT UND gzseek
+24:   FUNC GLOBAL DEFAULT UND gztell
+25:   FUNC GLOBAL DEFAULT UND gzwrite
+26:   FUNC GLOBAL DEFAULT UND lseek64@LIBC (2)
+27:   FUNC GLOBAL DEFAULT UND mmap64@LIBC (2)
+28:   FUNC GLOBAL DEFAULT UND munmap@LIBC (2)
+29:   FUNC GLOBAL DEFAULT UND read@LIBC (2)
+30:   OBJECT GLOBAL DEFAULT UND stderr@LIBC (2)
+31:   FUNC GLOBAL DEFAULT UND strerror@LIBC (2)
+32:   FUNC GLOBAL DEFAULT UND write@LIBC (2)
+33:   FUNC GLOBAL DEFAULT UND vfprintf@LIBC (2)
+34:   FUNC GLOBAL DEFAULT UND _ZN7android4base12StringP
+35:   FUNC GLOBAL DEFAULT UND _ZN7android4base13StringA
+36:   FUNC GLOBAL DEFAULT UND _ZdlPv
+37:   FUNC GLOBAL DEFAULT UND _Znwj
+38:   FUNC GLOBAL DEFAULT UND __aeabi_memclr@LIBC_N (3)
+39:   FUNC GLOBAL DEFAULT UND __aeabi_memcpy@LIBC_N (3)
+40:   FUNC GLOBAL DEFAULT UND abort@LIBC (2)
+41:   OBJECT GLOBAL DEFAULT UND __sF@LIBC (2)
+42:   FUNC GLOBAL DEFAULT UND fflush@LIBC (2)
+43:   FUNC GLOBAL DEFAULT 12 sparse_file_add_fd
+44:   FUNC GLOBAL DEFAULT 12 sparse_file_new
+45:   FUNC GLOBAL DEFAULT 12 __aeabi_ldivmod
+46:   FUNC GLOBAL DEFAULT 12 backed_block_file_offset
+47:   FUNC GLOBAL DEFAULT 12 backed_block_fill_val
+48:   FUNC GLOBAL DEFAULT 12 sparse_file_write
+49:   FUNC GLOBAL DEFAULT 12 __lshrdi3
+50:   FUNC GLOBAL DEFAULT 12 backed_block_add_fd
+51:   FUNC GLOBAL DEFAULT 12 backed_block_fd
+52:   FUNC GLOBAL DEFAULT 12 backed_block_iter_next
+53:   FUNC GLOBAL DEFAULT 12 write_fd_chunk
+54:   FUNC GLOBAL DEFAULT 12 sparse_file_callback
+55:   FUNC GLOBAL DEFAULT 12 sparse_file_verbose
+56:   FUNC GLOBAL DEFAULT 12 backed_block_block
+57:   FUNC GLOBAL DEFAULT 12 backed_block_add_file
+58:   FUNC GLOBAL DEFAULT 12 backed_block_list_destroy
+59:   FUNC GLOBAL DEFAULT 12 __gnu_uldivmod_helper
+60:   FUNC GLOBAL DEFAULT 12 write_skip_chunk
+61:   FUNC GLOBAL DEFAULT 12 sparse_file_import_auto
+62:   FUNC GLOBAL DEFAULT 12 __divdi3
+63:   FUNC GLOBAL DEFAULT 12 write_data_chunk
+64:   FUNC GLOBAL DEFAULT 12 output_file_open_fd
+65:   FUNC GLOBAL DEFAULT 12 sparse_default_print
+66:   FUNC GLOBAL DEFAULT 12 backed_block_add_data
+67:   FUNC GLOBAL DEFAULT 12 backed_block_add_fill
+68:   FUNC GLOBAL DEFAULT 12 sparse_file_import
+69:   FUNC GLOBAL DEFAULT 12 sparse_file_destroy
+70:   FUNC GLOBAL DEFAULT 12 backed_block_data
+71:   FUNC GLOBAL DEFAULT 12 backed_block_split
+72:   FUNC GLOBAL DEFAULT 12 write_normal_end_chunk
+73:   OBJECT GLOBAL DEFAULT 20 sparse_print_error
+74:   FUNC GLOBAL DEFAULT 12 sparse_crc32
+75:   FUNC GLOBAL DEFAULT 12 sparse_file_len
+76:   FUNC GLOBAL DEFAULT 12 write_sparse_end_chunk
+77:   FUNC GLOBAL DEFAULT 12 __aeabi_uidivmod
+78:   FUNC WEAK DEFAULT 12 __aeabi_ldiv0
+79:   FUNC GLOBAL DEFAULT 12 backed_block_list_move
+80:   FUNC GLOBAL DEFAULT 12 backed_block_type
+81:   FUNC GLOBAL DEFAULT 12 sparse_file_resparse
+82:   FUNC GLOBAL DEFAULT 12 __aeabi_uidiv
+83:   FUNC WEAK DEFAULT 12 __aeabi_idiv0
+84:   FUNC GLOBAL DEFAULT 12 sparse_count_chunks
+85:   FUNC GLOBAL DEFAULT 12 __udivsi3
+86:   FUNC GLOBAL DEFAULT 12 backed_block_iter_new
+87:   FUNC GLOBAL DEFAULT 12 backed_block_list_new
+88:   FUNC GLOBAL DEFAULT 12 sparse_file_block_size
+89:   OBJECT GLOBAL DEFAULT 20 sparse_print_verbose
+90:   FUNC WEAK DEFAULT 12 _ZNSt3__112basic_stringIc
+91:   FUNC GLOBAL DEFAULT 12 backed_block_destroy
+92:   FUNC GLOBAL DEFAULT 12 backed_block_len
+93:   FUNC GLOBAL DEFAULT 12 __aeabi_llsl
+94:   FUNC GLOBAL DEFAULT 12 output_file_close
+95:   FUNC GLOBAL DEFAULT 12 output_file_open_callback
+96:   FUNC GLOBAL DEFAULT 12 write_file_chunk
+97:   FUNC GLOBAL DEFAULT 12 sparse_file_read
+98:   FUNC GLOBAL DEFAULT 12 __udivdi3
+99:   FUNC GLOBAL DEFAULT 12 __ashldi3
+100:   FUNC GLOBAL DEFAULT 12 __aeabi_llsr
+101:   FUNC WEAK DEFAULT 12 _ZNSt3__112basic_stringIc
+102:   NOTYPE GLOBAL DEFAULT ABS _edata
+103:   FUNC GLOBAL DEFAULT 12 __gnu_ldivmod_helper
+104:   FUNC GLOBAL DEFAULT 12 sparse_file_foreach_chunk
+105:   FUNC GLOBAL DEFAULT 12 sparse_file_add_file
+106:   NOTYPE GLOBAL DEFAULT ABS _end
+107:   FUNC GLOBAL DEFAULT 12 read_all
+108:   FUNC GLOBAL DEFAULT 12 sparse_file_add_data
+109:   FUNC GLOBAL DEFAULT 12 sparse_file_add_fill
+110:   FUNC GLOBAL DEFAULT 12 backed_block_filename
+111:   NOTYPE GLOBAL DEFAULT ABS __bss_start
+112:   FUNC GLOBAL DEFAULT 12 write_fill_chunk

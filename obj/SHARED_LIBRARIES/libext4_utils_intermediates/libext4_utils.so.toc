@@ -1,0 +1,211 @@
+ 0x0000000e (SONAME)                     Library soname: [libext4_utils.so]
+  
+Symbol   contains 207 entries:
+Num:   Type Bind Vis Ndx Name
+0:   NOTYPE LOCAL DEFAULT UND
+1:   FUNC GLOBAL DEFAULT UND __cxa_finalize@LIBC (2)
+2:   FUNC GLOBAL DEFAULT UND __cxa_atexit@LIBC (2)
+3:   FUNC GLOBAL DEFAULT UND __register_atfork@LIBC (2)
+4:   FUNC GLOBAL DEFAULT UND __aeabi_memclr8@LIBC_N (3)
+5:   FUNC GLOBAL DEFAULT UND __aeabi_memcpy@LIBC_N (3)
+6:   FUNC GLOBAL DEFAULT UND __errno@LIBC (2)
+7:   FUNC GLOBAL DEFAULT UND __open_2@LIBC (2)
+8:   FUNC GLOBAL DEFAULT UND __stack_chk_fail@LIBC (2)
+9:   OBJECT GLOBAL DEFAULT UND __stack_chk_guard@LIBC (2)
+10:   FUNC GLOBAL DEFAULT UND __strlen_chk@LIBC (2)
+11:   FUNC GLOBAL DEFAULT UND __vsnprintf_chk@LIBC (2)
+12:   FUNC GLOBAL DEFAULT UND access@LIBC (2)
+13:   FUNC GLOBAL DEFAULT UND alphasort@LIBC (2)
+14:   FUNC GLOBAL DEFAULT UND raise@LIBC (2)
+15:   FUNC GLOBAL DEFAULT UND asprintf@LIBC (2)
+16:   FUNC GLOBAL DEFAULT UND calloc@LIBC (2)
+17:   FUNC GLOBAL DEFAULT UND close@LIBC (2)
+18:   FUNC GLOBAL DEFAULT UND fprintf@LIBC (2)
+19:   FUNC GLOBAL DEFAULT UND fputc@LIBC (2)
+20:   FUNC GLOBAL DEFAULT UND fputs@LIBC (2)
+21:   FUNC GLOBAL DEFAULT UND free@LIBC (2)
+22:   FUNC GLOBAL DEFAULT UND freecon
+23:   FUNC GLOBAL DEFAULT UND fscanf@LIBC (2)
+24:   FUNC GLOBAL DEFAULT UND fwrite@LIBC (2)
+25:   FUNC GLOBAL DEFAULT UND getline@LIBC (2)
+26:   FUNC GLOBAL DEFAULT UND longjmp@LIBC (2)
+27:   FUNC GLOBAL DEFAULT UND lstat@LIBC (2)
+28:   FUNC GLOBAL DEFAULT UND malloc@LIBC (2)
+29:   FUNC GLOBAL DEFAULT UND open@LIBC (2)
+30:   FUNC GLOBAL DEFAULT UND printf@LIBC (2)
+31:   FUNC GLOBAL DEFAULT UND puts@LIBC (2)
+32:   FUNC GLOBAL DEFAULT UND qsort@LIBC (2)
+33:   FUNC GLOBAL DEFAULT UND readlink@LIBC (2)
+34:   FUNC GLOBAL DEFAULT UND scandir@LIBC (2)
+35:   FUNC GLOBAL DEFAULT UND selabel_lookup
+36:   FUNC GLOBAL DEFAULT UND setjmp@LIBC (2)
+37:   FUNC GLOBAL DEFAULT UND sparse_file_destroy
+38:   FUNC GLOBAL DEFAULT UND sparse_file_new
+39:   FUNC GLOBAL DEFAULT UND sscanf@LIBC (2)
+40:   OBJECT GLOBAL DEFAULT UND stderr@LIBC (2)
+41:   FUNC GLOBAL DEFAULT UND strcmp@LIBC (2)
+42:   FUNC GLOBAL DEFAULT UND strcpy@LIBC (2)
+43:   FUNC GLOBAL DEFAULT UND strdup@LIBC (2)
+44:   FUNC GLOBAL DEFAULT UND strerror@LIBC (2)
+45:   FUNC GLOBAL DEFAULT UND strlen@LIBC (2)
+46:   FUNC GLOBAL DEFAULT UND strncmp@LIBC (2)
+47:   FUNC GLOBAL DEFAULT UND strtok_r@LIBC (2)
+48:   FUNC GLOBAL DEFAULT UND __read_chk@LIBC (2)
+49:   FUNC GLOBAL DEFAULT UND __strncpy_chk@LIBC (2)
+50:   FUNC GLOBAL DEFAULT UND __write_chk@LIBC_N (3)
+51:   FUNC GLOBAL DEFAULT UND lseek64@LIBC (2)
+52:   FUNC GLOBAL DEFAULT UND read@LIBC (2)
+53:   FUNC GLOBAL DEFAULT UND write@LIBC (2)
+54:   FUNC GLOBAL DEFAULT UND fstat@LIBC (2)
+55:   FUNC GLOBAL DEFAULT UND ioctl@LIBC (2)
+56:   FUNC GLOBAL DEFAULT UND sparse_file_add_data
+57:   FUNC GLOBAL DEFAULT UND sparse_file_write
+58:   FUNC GLOBAL DEFAULT UND strncpy@LIBC (2)
+59:   FUNC GLOBAL DEFAULT UND strtoull@LIBC (2)
+60:   FUNC GLOBAL DEFAULT UND uuid_generate
+61:   FUNC GLOBAL DEFAULT UND realloc@LIBC (2)
+62:   FUNC GLOBAL DEFAULT UND __aeabi_memclr@LIBC_N (3)
+63:   FUNC GLOBAL DEFAULT UND memcmp@LIBC (2)
+64:   FUNC GLOBAL DEFAULT UND sparse_file_add_file
+65:   FUNC GLOBAL DEFAULT UND _ZN7android4base10LogMess
+66:   FUNC GLOBAL DEFAULT UND _ZN7android4base10LogMess
+67:   FUNC GLOBAL DEFAULT UND _ZN7android4base10LogMess
+68:   FUNC GLOBAL DEFAULT UND _ZN7android4base21GetMini
+69:   FUNC GLOBAL DEFAULT UND _ZNKSt3__16locale9use_fac
+70:   FUNC GLOBAL DEFAULT UND _ZNKSt3__18ios_base6getlo
+71:   OBJECT GLOBAL DEFAULT UND _ZNSt3__15ctypeIcE2idE
+72:   FUNC GLOBAL DEFAULT UND _ZNSt3__16localeD1Ev
+73:   OBJECT GLOBAL DEFAULT UND _ZNSt3__17num_putIcNS_19o
+74:   FUNC GLOBAL DEFAULT UND _ZNSt3__18ios_base5clearE
+75:   FUNC GLOBAL DEFAULT UND _ZSt18uncaught_exceptionv
+76:   FUNC GLOBAL DEFAULT UND _ZdlPv
+77:   FUNC GLOBAL DEFAULT UND _Znwj
+78:   FUNC GLOBAL DEFAULT UND __aeabi_memset@LIBC_N (3)
+79:   FUNC GLOBAL DEFAULT UND closedir@LIBC (2)
+80:   FUNC GLOBAL DEFAULT UND opendir@LIBC (2)
+81:   FUNC GLOBAL DEFAULT UND property_get
+82:   FUNC GLOBAL DEFAULT UND readdir@LIBC (2)
+83:   OBJECT GLOBAL DEFAULT UND __sF@LIBC (2)
+84:   FUNC GLOBAL DEFAULT UND abort@LIBC (2)
+85:   FUNC GLOBAL DEFAULT UND fflush@LIBC (2)
+86:   FUNC GLOBAL DEFAULT UND dl_iterate_phdr@LIBC (4)
+87:   FUNC GLOBAL DEFAULT UND dladdr@LIBC (4)
+88:   FUNC GLOBAL DEFAULT 12 generate_base_alloc_file_
+89:   FUNC GLOBAL DEFAULT 12 inode_set_selinux
+90:   FUNC GLOBAL DEFAULT 12 allocate_blocks
+91:   FUNC GLOBAL DEFAULT 12 SHA1Transform
+92:   FUNC GLOBAL DEFAULT 12 ext4_free_fs_aux_info
+93:   FUNC GLOBAL DEFAULT 12 reserve_bg_chunk
+94:   FUNC GLOBAL DEFAULT 12 allocate_inode
+95:   FUNC GLOBAL DEFAULT 12 __aeabi_uidiv
+96:   OBJECT GLOBAL DEFAULT 21 ext4_sparse_file
+97:   FUNC GLOBAL DEFAULT 12 get_oob_block
+98:   FUNC GLOBAL DEFAULT 12 last_region
+99:   FUNC GLOBAL DEFAULT 12 __udivsi3
+100:   FUNC GLOBAL DEFAULT 12 __ashldi3
+101:   FUNC GLOBAL DEFAULT 12 make_ext4fs_sparse_fd_ali
+102:   FUNC GLOBAL DEFAULT 12 write_sb
+103:   FUNC GLOBAL DEFAULT 12 add_directory
+104:   FUNC GLOBAL DEFAULT 12 SHA1Update
+105:   FUNC GLOBAL DEFAULT 12 get_directories
+106:   FUNC GLOBAL DEFAULT 12 get_bg_flags
+107:   FUNC GLOBAL DEFAULT 12 get_next_region
+108:   FUNC GLOBAL DEFAULT 12 get_region
+109:   FUNC GLOBAL DEFAULT 12 make_ext4fs_directory_ali
+110:   FUNC GLOBAL DEFAULT 12 read_ext
+111:   FUNC GLOBAL DEFAULT 12 block_allocator_free
+112:   FUNC GLOBAL DEFAULT 12 inode_allocate_extents
+113:   FUNC GLOBAL DEFAULT 12 ext4_create_resize_inode
+114:   FUNC GLOBAL DEFAULT 12 get_free_inodes
+115:   FUNC GLOBAL DEFAULT 12 ext4_create_journal_inode
+116:   FUNC GLOBAL DEFAULT 12 reset_ext4fs_info
+117:   FUNC WEAK DEFAULT 12 _ZNSt3__113basic_ostreamI
+118:   FUNC GLOBAL DEFAULT 12 ext4_create_fs_aux_info
+119:   FUNC GLOBAL DEFAULT 12 block_allocator_init
+120:   OBJECT GLOBAL DEFAULT 21 base_fs_allocations
+121:   FUNC GLOBAL DEFAULT 12 ext4_fill_in_sb
+122:   FUNC GLOBAL DEFAULT 12 is_block_device_fd
+123:   FUNC GLOBAL DEFAULT 12 make_ext4fs_directory
+124:   FUNC GLOBAL DEFAULT 12 advance_blocks
+125:   FUNC GLOBAL DEFAULT 12 make_ext4fs_sparse_fd_dir
+126:   FUNC GLOBAL DEFAULT 12 make_file
+127:   OBJECT GLOBAL DEFAULT 15 blk_file_major_ver
+128:   FUNC GLOBAL DEFAULT 12 make_ext4fs_sparse_fd_dir
+129:   FUNC GLOBAL DEFAULT 12 ext4_parse_sb
+130:   NOTYPE GLOBAL DEFAULT ABS _edata
+131:   OBJECT GLOBAL DEFAULT 21 setjmp_env
+132:   FUNC GLOBAL DEFAULT 12 wipe_block_device
+133:   FUNC GLOBAL DEFAULT 12 ext4_crc16
+134:   FUNC WEAK DEFAULT 12 _ZNSt3__124__put_characte
+135:   FUNC GLOBAL DEFAULT 12 get_saved_allocation_chai
+136:   FUNC GLOBAL DEFAULT 12 make_ext4fs
+137:   FUNC GLOBAL DEFAULT 12 region_list_merge
+138:   FUNC GLOBAL DEFAULT 12 __divdi3
+139:   FUNC GLOBAL DEFAULT 12 get_block
+140:   FUNC GLOBAL DEFAULT 12 __gnu_ldivmod_helper
+141:   FUNC GLOBAL DEFAULT 12 ext4_update_free
+142:   FUNC GLOBAL DEFAULT 12 ext4_bg_has_super_block
+143:   FUNC GLOBAL DEFAULT 12 append_oob_allocation
+144:   FUNC GLOBAL DEFAULT 12 inode_set_capabilities
+145:   FUNC GLOBAL DEFAULT 12 __lshrdi3
+146:   FUNC GLOBAL DEFAULT 12 create_allocation
+147:   FUNC GLOBAL DEFAULT 12 get_free_blocks
+148:   FUNC GLOBAL DEFAULT 12 free_alloc
+149:   FUNC WEAK DEFAULT 12 _ZNSt3__113basic_ostreamI
+150:   FUNC GLOBAL DEFAULT 12 e4crypt_is_native
+151:   FUNC GLOBAL DEFAULT 12 make_directory
+152:   FUNC GLOBAL DEFAULT 12 block_allocation_len
+153:   FUNC GLOBAL DEFAULT 12 __aeabi_uldivmod
+154:   FUNC GLOBAL DEFAULT 12 SHA1Init
+155:   FUNC GLOBAL DEFAULT 12 make_ext4fs_internal
+156:   FUNC GLOBAL DEFAULT 12 reserve_blocks_for_alloca
+157:   FUNC GLOBAL DEFAULT 12 __aeabi_uidivmod
+158:   NOTYPE GLOBAL DEFAULT ABS __bss_start
+159:   OBJECT GLOBAL DEFAULT 21 aux_info
+160:   FUNC GLOBAL DEFAULT 12 get_inode
+161:   FUNC GLOBAL DEFAULT 12 reserve_oob_blocks
+162:   FUNC WEAK DEFAULT 12 __aeabi_ldiv0
+163:   NOTYPE GLOBAL DEFAULT ABS _end
+164:   FUNC GLOBAL DEFAULT 12 region_list_append
+165:   FUNC WEAK DEFAULT 12 __aeabi_idiv0
+166:   FUNC GLOBAL DEFAULT 12 write_ext4_image
+167:   FUNC GLOBAL DEFAULT 12 inode_allocate_data_indir
+168:   FUNC WEAK DEFAULT 12 _ZNSt3__113basic_ostreamI
+169:   FUNC GLOBAL DEFAULT 12 make_ext4fs_sparse_fd
+170:   OBJECT GLOBAL DEFAULT 15 blk_file_minor_ver
+171:   FUNC GLOBAL DEFAULT 12 ext4fixup
+172:   FUNC GLOBAL DEFAULT 12 __aeabi_ldivmod
+173:   FUNC GLOBAL DEFAULT 12 ext4fixup_internal
+174:   FUNC GLOBAL DEFAULT 12 bitmap_get_bit
+175:   FUNC GLOBAL DEFAULT 12 __udivdi3
+176:   FUNC GLOBAL DEFAULT 12 inode_set_permissions
+177:   FUNC GLOBAL DEFAULT 12 advance_oob_blocks
+178:   FUNC GLOBAL DEFAULT 12 print_blocks
+179:   FUNC GLOBAL DEFAULT 12 parse_num
+180:   FUNC GLOBAL DEFAULT 12 inode_allocate_data_exten
+181:   FUNC GLOBAL DEFAULT 12 SHA1Final
+182:   FUNC GLOBAL DEFAULT 12 rewind_alloc
+183:   FUNC GLOBAL DEFAULT 12 bitmap_clear_bit
+184:   FUNC GLOBAL DEFAULT 12 read_sb
+185:   FUNC GLOBAL DEFAULT 12 reduce_allocation
+186:   FUNC GLOBAL DEFAULT 12 ext4_parse_sb_info
+187:   FUNC GLOBAL DEFAULT 12 inode_allocate_file_exten
+188:   FUNC GLOBAL DEFAULT 12 __gnu_uldivmod_helper
+189:   FUNC GLOBAL DEFAULT 12 inode_attach_resize
+190:   FUNC GLOBAL DEFAULT 12 __aeabi_llsl
+191:   OBJECT GLOBAL DEFAULT 21 info
+192:   FUNC WEAK DEFAULT 12 _ZNSt3__113basic_ostreamI
+193:   FUNC GLOBAL DEFAULT 12 append_region
+194:   FUNC GLOBAL DEFAULT 12 allocate_block
+195:   FUNC GLOBAL DEFAULT 12 get_xattr_block_for_inode
+196:   FUNC GLOBAL DEFAULT 12 e4crypt_policy_ensure
+197:   FUNC GLOBAL DEFAULT 12 __aeabi_llsr
+198:   FUNC GLOBAL DEFAULT 12 make_link
+199:   FUNC GLOBAL DEFAULT 12 ext4_queue_sb
+200:   FUNC GLOBAL DEFAULT 12 get_file_size
+201:   OBJECT GLOBAL DEFAULT 20 blk_file_header_fmt
+202:   OBJECT GLOBAL DEFAULT 21 force
+203:   FUNC GLOBAL DEFAULT 12 get_block_device_size
+204:   FUNC GLOBAL DEFAULT 12 inode_allocate_indirect
+205:   FUNC GLOBAL DEFAULT 12 reserve_inodes
+206:   FUNC GLOBAL DEFAULT 12 block_allocation_num_regi

@@ -1,0 +1,458 @@
+ 0x0000000e (SONAME)                     Library soname: [libpng.so]
+  
+Symbol   contains 454 entries:
+Num:   Type Bind Vis Ndx Name
+0:   NOTYPE LOCAL DEFAULT UND
+1:   FUNC GLOBAL DEFAULT UND __cxa_finalize@LIBC (2)
+2:   FUNC GLOBAL DEFAULT UND raise@LIBC (2)
+3:   FUNC GLOBAL DEFAULT UND __cxa_atexit@LIBC (2)
+4:   FUNC GLOBAL DEFAULT UND __register_atfork@LIBC (2)
+5:   FUNC GLOBAL DEFAULT UND __aeabi_memclr@LIBC_N (3)
+6:   FUNC GLOBAL DEFAULT UND __aeabi_memclr8@LIBC_N (3)
+7:   FUNC GLOBAL DEFAULT UND __aeabi_memcpy4@LIBC_N (3)
+8:   FUNC GLOBAL DEFAULT UND __aeabi_memset@LIBC_N (3)
+9:   FUNC GLOBAL DEFAULT UND __stack_chk_fail@LIBC (2)
+10:   OBJECT GLOBAL DEFAULT UND __stack_chk_guard@LIBC (2)
+11:   FUNC GLOBAL DEFAULT UND adler32
+12:   FUNC GLOBAL DEFAULT UND crc32
+13:   FUNC GLOBAL DEFAULT UND fclose@LIBC (2)
+14:   FUNC GLOBAL DEFAULT UND floor@LIBC (4)
+15:   FUNC GLOBAL DEFAULT UND free@LIBC (2)
+16:   FUNC GLOBAL DEFAULT UND frexp@LIBC (4)
+17:   FUNC GLOBAL DEFAULT UND inflateReset
+18:   FUNC GLOBAL DEFAULT UND longjmp@LIBC (2)
+19:   FUNC GLOBAL DEFAULT UND memcmp@LIBC (2)
+20:   FUNC GLOBAL DEFAULT UND modf@LIBC (4)
+21:   FUNC GLOBAL DEFAULT UND pow@LIBC (4)
+22:   FUNC GLOBAL DEFAULT UND setjmp@LIBC (2)
+23:   FUNC GLOBAL DEFAULT UND abort@LIBC (2)
+24:   FUNC GLOBAL DEFAULT UND fprintf@LIBC (2)
+25:   FUNC GLOBAL DEFAULT UND fputc@LIBC (2)
+26:   OBJECT GLOBAL DEFAULT UND stderr@LIBC (2)
+27:   FUNC GLOBAL DEFAULT UND atof@LIBC (2)
+28:   FUNC GLOBAL DEFAULT UND __aeabi_memcpy@LIBC_N (3)
+29:   FUNC GLOBAL DEFAULT UND malloc@LIBC (2)
+30:   FUNC GLOBAL DEFAULT UND inflate
+31:   FUNC GLOBAL DEFAULT UND __errno@LIBC (2)
+32:   FUNC GLOBAL DEFAULT UND fopen@LIBC (2)
+33:   FUNC GLOBAL DEFAULT UND inflateEnd
+34:   FUNC GLOBAL DEFAULT UND strerror@LIBC (2)
+35:   FUNC GLOBAL DEFAULT UND fread@LIBC (2)
+36:   FUNC GLOBAL DEFAULT UND __memcpy_chk@LIBC (2)
+37:   FUNC GLOBAL DEFAULT UND inflateInit_
+38:   FUNC GLOBAL DEFAULT UND strlen@LIBC (2)
+39:   FUNC GLOBAL DEFAULT UND strncmp@LIBC (2)
+40:   FUNC GLOBAL DEFAULT UND fflush@LIBC (2)
+41:   FUNC GLOBAL DEFAULT UND fwrite@LIBC (2)
+42:   FUNC GLOBAL DEFAULT UND __aeabi_memset8@LIBC_N (3)
+43:   FUNC GLOBAL DEFAULT UND deflateEnd
+44:   FUNC GLOBAL DEFAULT UND ferror@LIBC (2)
+45:   FUNC GLOBAL DEFAULT UND gmtime@LIBC (2)
+46:   FUNC GLOBAL DEFAULT UND remove@LIBC (2)
+47:   FUNC GLOBAL DEFAULT UND deflate
+48:   FUNC GLOBAL DEFAULT UND deflateInit2_
+49:   FUNC GLOBAL DEFAULT UND deflateReset
+50:   OBJECT GLOBAL DEFAULT UND __sF@LIBC (2)
+51:   FUNC GLOBAL DEFAULT UND __vsnprintf_chk@LIBC (2)
+52:   FUNC GLOBAL DEFAULT UND dl_iterate_phdr@LIBC (5)
+53:   FUNC GLOBAL DEFAULT UND dladdr@LIBC (5)
+54:   FUNC GLOBAL DEFAULT 12 png_benign_error
+55:   FUNC GLOBAL DEFAULT 12 png_get_cHRM
+56:   FUNC GLOBAL DEFAULT 12 png_get_pixel_aspect_rati
+57:   FUNC GLOBAL DEFAULT 12 png_read_end
+58:   FUNC GLOBAL DEFAULT 12 png_sig_cmp
+59:   FUNC GLOBAL DEFAULT 12 png_read_transform_info
+60:   FUNC GLOBAL DEFAULT 12 png_gamma_16bit_correct
+61:   FUNC GLOBAL DEFAULT 12 png_set_cHRM
+62:   FUNC GLOBAL DEFAULT 12 png_push_restore_buffer
+63:   FUNC GLOBAL DEFAULT 12 png_colorspace_set_endpoi
+64:   FUNC GLOBAL DEFAULT 12 png_free
+65:   FUNC GLOBAL DEFAULT 12 png_handle_sRGB
+66:   FUNC GLOBAL DEFAULT 12 png_set_strip_16
+67:   FUNC GLOBAL DEFAULT 12 png_read_row
+68:   FUNC GLOBAL DEFAULT 12 png_handle_iCCP
+69:   FUNC GLOBAL DEFAULT 12 png_malloc_base
+70:   FUNC GLOBAL DEFAULT 12 png_set_text_compression_
+71:   FUNC GLOBAL DEFAULT 12 png_write_rows
+72:   FUNC GLOBAL DEFAULT 12 png_gamma_8bit_correct
+73:   FUNC GLOBAL DEFAULT 12 png_write_image
+74:   FUNC GLOBAL DEFAULT 12 png_chunk_unknown_handlin
+75:   FUNC GLOBAL DEFAULT 12 png_process_IDAT_data
+76:   FUNC GLOBAL DEFAULT 12 png_get_cHRM_XYZ
+77:   FUNC GLOBAL DEFAULT 12 png_get_oFFs
+78:   FUNC GLOBAL DEFAULT 12 png_get_y_offset_microns
+79:   FUNC GLOBAL DEFAULT 12 png_set_chunk_cache_max
+80:   FUNC GLOBAL DEFAULT 12 png_start_read_image
+81:   FUNC GLOBAL DEFAULT 12 png_set_oFFs
+82:   FUNC GLOBAL DEFAULT 12 png_set_text_compression_
+83:   FUNC GLOBAL DEFAULT 12 png_handle_IEND
+84:   FUNC GLOBAL DEFAULT 12 png_handle_sBIT
+85:   FUNC GLOBAL DEFAULT 12 png_get_header_version
+86:   FUNC GLOBAL DEFAULT 12 png_read_chunk_header
+87:   FUNC GLOBAL DEFAULT 12 png_read_finish_row
+88:   FUNC GLOBAL DEFAULT 12 png_image_write_to_file
+89:   FUNC GLOBAL DEFAULT 12 png_save_uint_16
+90:   FUNC GLOBAL DEFAULT 12 png_push_read_sig
+91:   FUNC GLOBAL DEFAULT 12 png_icc_set_sRGB
+92:   FUNC GLOBAL DEFAULT 12 png_set_option
+93:   FUNC GLOBAL DEFAULT 12 png_crc_read
+94:   FUNC GLOBAL DEFAULT 12 png_handle_bKGD
+95:   FUNC GLOBAL DEFAULT 12 png_handle_zTXt
+96:   FUNC GLOBAL DEFAULT 12 png_process_data_pause
+97:   FUNC GLOBAL DEFAULT 12 png_push_have_info
+98:   FUNC GLOBAL DEFAULT 12 png_set_sCAL_s
+99:   FUNC GLOBAL DEFAULT 12 png_write_flush
+100:   FUNC GLOBAL DEFAULT 12 png_check_chunk_name
+101:   FUNC GLOBAL DEFAULT 12 png_set_expand
+102:   FUNC GLOBAL DEFAULT 12 png_set_compression_level
+103:   FUNC GLOBAL DEFAULT 12 png_get_header_ver
+104:   FUNC GLOBAL DEFAULT 12 png_safe_execute
+105:   FUNC GLOBAL DEFAULT 12 png_get_cHRM_fixed
+106:   FUNC GLOBAL DEFAULT 12 png_handle_pHYs
+107:   FUNC GLOBAL DEFAULT 12 png_push_read_chunk
+108:   FUNC GLOBAL DEFAULT 12 png_set_chunk_malloc_max
+109:   FUNC GLOBAL DEFAULT 12 png_init_io
+110:   FUNC GLOBAL DEFAULT 12 png_get_chunk_malloc_max
+111:   FUNC GLOBAL DEFAULT 12 png_set_read_user_transfo
+112:   FUNC GLOBAL DEFAULT 12 png_set_invalid
+113:   FUNC GLOBAL DEFAULT 12 png_set_flush
+114:   FUNC GLOBAL DEFAULT 12 png_convert_to_rfc1123_bu
+115:   FUNC GLOBAL DEFAULT 12 png_destroy_read_struct
+116:   NOTYPE GLOBAL DEFAULT ABS _end
+117:   FUNC WEAK DEFAULT 12 __aeabi_idiv0
+118:   FUNC GLOBAL DEFAULT 12 png_get_filter_type
+119:   FUNC GLOBAL DEFAULT 12 png_handle_tEXt
+120:   FUNC GLOBAL DEFAULT 12 png_default_flush
+121:   FUNC GLOBAL DEFAULT 12 png_handle_tIME
+122:   FUNC GLOBAL DEFAULT 12 png_read_filter_row_paeth
+123:   FUNC GLOBAL DEFAULT 12 png_set_compression_strat
+124:   FUNC GLOBAL DEFAULT 12 png_get_sCAL_s
+125:   FUNC GLOBAL DEFAULT 12 png_get_signature
+126:   FUNC GLOBAL DEFAULT 12 png_create_read_struct_2
+127:   FUNC GLOBAL DEFAULT 12 png_set_read_status_fn
+128:   FUNC GLOBAL DEFAULT 12 png_read_filter_row_sub3_
+129:   FUNC GLOBAL DEFAULT 12 png_handle_sCAL
+130:   FUNC GLOBAL DEFAULT 12 png_handle_iTXt
+131:   FUNC GLOBAL DEFAULT 12 png_write_info_before_PLT
+132:   FUNC GLOBAL DEFAULT 12 png_write_oFFs
+133:   FUNC GLOBAL DEFAULT 12 png_set_tRNS_to_alpha
+134:   FUNC GLOBAL DEFAULT 12 png_get_uint_31
+135:   FUNC GLOBAL DEFAULT 12 png_destroy_png_struct
+136:   FUNC GLOBAL DEFAULT 12 png_get_uint_32
+137:   FUNC GLOBAL DEFAULT 12 png_write_end
+138:   FUNC GLOBAL DEFAULT 12 png_get_x_offset_inches
+139:   FUNC GLOBAL DEFAULT 12 png_image_error
+140:   FUNC GLOBAL DEFAULT 12 png_get_cHRM_XYZ_fixed
+141:   FUNC GLOBAL DEFAULT 12 png_get_channels
+142:   FUNC GLOBAL DEFAULT 12 png_set_write_user_transf
+143:   FUNC GLOBAL DEFAULT 12 png_write_chunk_data
+144:   FUNC GLOBAL DEFAULT 12 png_write_row
+145:   FUNC GLOBAL DEFAULT 12 png_image_begin_read_from
+146:   FUNC GLOBAL DEFAULT 12 png_read_push_finish_row
+147:   FUNC GLOBAL DEFAULT 12 png_set_filter_heuristics
+148:   FUNC GLOBAL DEFAULT 12 png_get_io_chunk_type
+149:   FUNC GLOBAL DEFAULT 12 png_set_mem_fn
+150:   FUNC GLOBAL DEFAULT 12 png_handle_hIST
+151:   FUNC GLOBAL DEFAULT 12 png_get_current_row_numbe
+152:   FUNC GLOBAL DEFAULT 12 png_get_sRGB
+153:   FUNC GLOBAL DEFAULT 12 png_get_user_height_max
+154:   FUNC GLOBAL DEFAULT 12 png_handle_pCAL
+155:   FUNC GLOBAL DEFAULT 12 png_colorspace_sync_info
+156:   FUNC GLOBAL DEFAULT 12 png_fixed
+157:   FUNC GLOBAL DEFAULT 12 png_get_color_type
+158:   FUNC GLOBAL DEFAULT 12 png_set_compression_buffe
+159:   FUNC GLOBAL DEFAULT 12 png_set_gAMA_fixed
+160:   FUNC GLOBAL DEFAULT 12 png_write_sCAL_s
+161:   FUNC GLOBAL DEFAULT 12 png_set_sRGB
+162:   FUNC GLOBAL DEFAULT 12 png_get_user_transform_pt
+163:   FUNC GLOBAL DEFAULT 12 png_destroy_write_struct
+164:   FUNC GLOBAL DEFAULT 12 png_get_iCCP
+165:   FUNC GLOBAL DEFAULT 12 png_colorspace_set_gamma
+166:   FUNC GLOBAL DEFAULT 12 png_set_expand_gray_1_2_4
+167:   FUNC GLOBAL DEFAULT 12 png_get_rowbytes
+168:   FUNC GLOBAL DEFAULT 12 png_create_write_struct
+169:   FUNC GLOBAL DEFAULT 12 png_set_iCCP
+170:   FUNC GLOBAL DEFAULT 12 png_set_read_user_chunk_f
+171:   FUNC GLOBAL DEFAULT 12 png_get_compression_type
+172:   FUNC GLOBAL DEFAULT 12 png_format_number
+173:   FUNC GLOBAL DEFAULT 12 png_set_rgb_to_gray_fixed
+174:   FUNC GLOBAL DEFAULT 12 png_longjmp
+175:   FUNC GLOBAL DEFAULT 12 png_do_read_transformatio
+176:   FUNC GLOBAL DEFAULT 12 png_get_pixels_per_meter
+177:   FUNC GLOBAL DEFAULT 12 png_handle_IHDR
+178:   FUNC GLOBAL DEFAULT 12 png_set_compression_windo
+179:   FUNC GLOBAL DEFAULT 12 png_error
+180:   FUNC GLOBAL DEFAULT 12 png_get_io_state
+181:   FUNC GLOBAL DEFAULT 12 png_set_rgb_to_gray
+182:   NOTYPE GLOBAL DEFAULT ABS _edata
+183:   OBJECT GLOBAL DEFAULT 15 png_sRGB_delta
+184:   FUNC GLOBAL DEFAULT 12 png_user_version_check
+185:   FUNC GLOBAL DEFAULT 12 png_set_text_compression_
+186:   FUNC GLOBAL DEFAULT 12 png_write_chunk
+187:   FUNC GLOBAL DEFAULT 12 png_permit_mng_features
+188:   FUNC GLOBAL DEFAULT 12 png_save_uint_32
+189:   FUNC GLOBAL DEFAULT 12 png_handle_PLTE
+190:   FUNC GLOBAL DEFAULT 12 png_compress_IDAT
+191:   FUNC GLOBAL DEFAULT 12 png_get_sBIT
+192:   FUNC GLOBAL DEFAULT 12 png_check_IHDR
+193:   FUNC GLOBAL DEFAULT 12 png_colorspace_sync
+194:   FUNC GLOBAL DEFAULT 12 png_set_sBIT
+195:   FUNC GLOBAL DEFAULT 12 png_write_gAMA_fixed
+196:   FUNC GLOBAL DEFAULT 12 png_get_pHYs_dpi
+197:   FUNC GLOBAL DEFAULT 12 png_get_palette_max
+198:   FUNC GLOBAL DEFAULT 12 png_read_data
+199:   FUNC GLOBAL DEFAULT 12 png_set_unknown_chunks
+200:   FUNC GLOBAL DEFAULT 12 png_default_write_data
+201:   FUNC GLOBAL DEFAULT 12 png_set_compression_metho
+202:   FUNC GLOBAL DEFAULT 12 png_image_finish_read
+203:   FUNC GLOBAL DEFAULT 12 png_create_png_struct
+204:   FUNC GLOBAL DEFAULT 12 png_read_sig
+205:   FUNC GLOBAL DEFAULT 12 __aeabi_uidivmod
+206:   FUNC GLOBAL DEFAULT 12 png_image_free
+207:   FUNC GLOBAL DEFAULT 12 png_reset_crc
+208:   FUNC GLOBAL DEFAULT 12 png_get_bKGD
+209:   FUNC GLOBAL DEFAULT 12 png_set_compression_mem_l
+210:   FUNC GLOBAL DEFAULT 12 png_fixed_error
+211:   FUNC GLOBAL DEFAULT 12 png_gamma_correct
+212:   FUNC GLOBAL DEFAULT 12 png_get_y_pixels_per_inch
+213:   FUNC GLOBAL DEFAULT 12 png_get_pHYs
+214:   FUNC GLOBAL DEFAULT 12 png_set_keep_unknown_chun
+215:   FUNC GLOBAL DEFAULT 12 png_default_read_data
+216:   FUNC GLOBAL DEFAULT 12 png_set_gamma
+217:   FUNC GLOBAL DEFAULT 12 png_set_bKGD
+218:   FUNC GLOBAL DEFAULT 12 png_write_chunk_start
+219:   FUNC GLOBAL DEFAULT 12 png_set_pHYs
+220:   FUNC GLOBAL DEFAULT 12 png_read_filter_row_paeth
+221:   FUNC GLOBAL DEFAULT 12 png_check_keyword
+222:   FUNC GLOBAL DEFAULT 12 png_destroy_info_struct
+223:   FUNC GLOBAL DEFAULT 12 png_write_sRGB
+224:   FUNC GLOBAL DEFAULT 12 png_get_copyright
+225:   FUNC GLOBAL DEFAULT 12 png_get_tIME
+226:   FUNC GLOBAL DEFAULT 12 png_get_sCAL_fixed
+227:   FUNC GLOBAL DEFAULT 12 png_combine_row
+228:   FUNC GLOBAL DEFAULT 12 png_read_start_row
+229:   FUNC GLOBAL DEFAULT 12 png_get_image_height
+230:   FUNC GLOBAL DEFAULT 12 png_image_write_to_stdio
+231:   FUNC GLOBAL DEFAULT 12 png_write_iCCP
+232:   FUNC GLOBAL DEFAULT 12 png_set_tIME
+233:   FUNC GLOBAL DEFAULT 12 png_get_io_ptr
+234:   FUNC GLOBAL DEFAULT 12 png_process_some_data
+235:   FUNC GLOBAL DEFAULT 12 png_handle_sPLT
+236:   FUNC GLOBAL DEFAULT 12 png_set_expand_16
+237:   FUNC GLOBAL DEFAULT 12 png_get_sCAL
+238:   FUNC GLOBAL DEFAULT 12 png_ascii_from_fp
+239:   FUNC GLOBAL DEFAULT 12 png_malloc_warn
+240:   FUNC GLOBAL DEFAULT 12 png_write_start_row
+241:   FUNC GLOBAL DEFAULT 12 png_icc_check_tag_table
+242:   FUNC GLOBAL DEFAULT 12 png_get_user_chunk_ptr
+243:   FUNC GLOBAL DEFAULT 12 png_set_sCAL
+244:   FUNC GLOBAL DEFAULT 12 png_crc_finish
+245:   FUNC GLOBAL DEFAULT 12 png_progressive_combine_r
+246:   FUNC GLOBAL DEFAULT 12 png_write_IEND
+247:   FUNC GLOBAL DEFAULT 12 png_write_sBIT
+248:   FUNC GLOBAL DEFAULT 12 png_read_update_info
+249:   FUNC GLOBAL DEFAULT 12 png_handle_unknown
+250:   FUNC GLOBAL DEFAULT 12 png_free_buffer_list
+251:   FUNC GLOBAL DEFAULT 12 png_icc_check_length
+252:   FUNC GLOBAL DEFAULT 12 png_get_compression_buffe
+253:   FUNC GLOBAL DEFAULT 12 png_set_user_transform_in
+254:   FUNC GLOBAL DEFAULT 12 png_get_x_pixels_per_inch
+255:   FUNC GLOBAL DEFAULT 12 png_set_background_fixed
+256:   FUNC GLOBAL DEFAULT 12 png_write_bKGD
+257:   FUNC GLOBAL DEFAULT 12 png_zstream_error
+258:   FUNC GLOBAL DEFAULT 12 png_get_rgb_to_gray_statu
+259:   FUNC GLOBAL DEFAULT 12 png_set_gamma_fixed
+260:   FUNC GLOBAL DEFAULT 12 png_write_zTXt
+261:   FUNC GLOBAL DEFAULT 12 png_get_hIST
+262:   FUNC GLOBAL DEFAULT 12 png_realloc_array
+263:   FUNC GLOBAL DEFAULT 12 png_init_read_transformat
+264:   FUNC GLOBAL DEFAULT 12 png_write_pHYs
+265:   FUNC GLOBAL DEFAULT 12 png_get_pCAL
+266:   FUNC GLOBAL DEFAULT 12 png_set_error_fn
+267:   FUNC GLOBAL DEFAULT 12 png_set_hIST
+268:   FUNC GLOBAL DEFAULT 12 png_build_grayscale_palet
+269:   FUNC GLOBAL DEFAULT 12 png_get_bit_depth
+270:   FUNC GLOBAL DEFAULT 12 png_read_filter_row
+271:   FUNC GLOBAL DEFAULT 12 png_set_pCAL
+272:   FUNC GLOBAL DEFAULT 12 png_set_check_for_invalid
+273:   FUNC GLOBAL DEFAULT 12 png_set_text_compression_
+274:   FUNC GLOBAL DEFAULT 12 png_read_filter_row_up_ne
+275:   FUNC GLOBAL DEFAULT 12 png_write_tEXt
+276:   FUNC GLOBAL DEFAULT 12 png_write_tIME
+277:   FUNC GLOBAL DEFAULT 12 __udivsi3
+278:   FUNC GLOBAL DEFAULT 12 png_access_version_number
+279:   FUNC GLOBAL DEFAULT 12 png_image_begin_read_from
+280:   FUNC GLOBAL DEFAULT 12 png_read_image
+281:   FUNC GLOBAL DEFAULT 12 png_set_filter_heuristics
+282:   FUNC GLOBAL DEFAULT 12 png_flush
+283:   FUNC GLOBAL DEFAULT 12 png_get_IHDR
+284:   FUNC GLOBAL DEFAULT 12 png_convert_from_struct_t
+285:   FUNC GLOBAL DEFAULT 12 png_get_x_offset_inches_f
+286:   FUNC GLOBAL DEFAULT 12 png_read_png
+287:   FUNC GLOBAL DEFAULT 12 png_set_packswap
+288:   FUNC GLOBAL DEFAULT 12 png_set_interlace_handlin
+289:   FUNC GLOBAL DEFAULT 12 png_set_IHDR
+290:   FUNC GLOBAL DEFAULT 12 png_set_user_limits
+291:   FUNC GLOBAL DEFAULT 12 png_get_y_offset_inches
+292:   FUNC GLOBAL DEFAULT 12 png_write_sig
+293:   FUNC GLOBAL DEFAULT 12 png_get_PLTE
+294:   FUNC GLOBAL DEFAULT 12 png_get_x_offset_pixels
+295:   FUNC GLOBAL DEFAULT 12 png_push_process_row
+296:   FUNC GLOBAL DEFAULT 12 png_set_invert_alpha
+297:   FUNC GLOBAL DEFAULT 12 png_write_iTXt
+298:   FUNC GLOBAL DEFAULT 12 png_chunk_report
+299:   FUNC GLOBAL DEFAULT 12 png_set_invert_mono
+300:   FUNC GLOBAL DEFAULT 12 png_set_PLTE
+301:   FUNC GLOBAL DEFAULT 12 png_create_write_struct_2
+302:   FUNC GLOBAL DEFAULT 12 png_reset_zstream
+303:   FUNC GLOBAL DEFAULT 12 png_get_progressive_ptr
+304:   FUNC GLOBAL DEFAULT 12 png_set_text_2
+305:   FUNC GLOBAL DEFAULT 12 png_handle_tRNS
+306:   FUNC GLOBAL DEFAULT 12 png_set_cHRM_XYZ
+307:   FUNC GLOBAL DEFAULT 12 png_handle_as_unknown
+308:   FUNC GLOBAL DEFAULT 12 png_zfree
+309:   FUNC GLOBAL DEFAULT 12 png_set_longjmp_fn
+310:   FUNC GLOBAL DEFAULT 12 png_do_read_interlace
+311:   FUNC GLOBAL DEFAULT 12 png_read_filter_row_avg4_
+312:   FUNC GLOBAL DEFAULT 12 png_check_fp_string
+313:   FUNC GLOBAL DEFAULT 12 png_push_read_IDAT
+314:   FUNC GLOBAL DEFAULT 12 png_read_IDAT_data
+315:   FUNC GLOBAL DEFAULT 12 png_set_alpha_mode_fixed
+316:   FUNC GLOBAL DEFAULT 12 png_write_find_filter
+317:   FUNC GLOBAL DEFAULT 12 png_get_pixels_per_inch
+318:   FUNC GLOBAL DEFAULT 12 png_write_data
+319:   FUNC GLOBAL DEFAULT 12 png_do_write_transformati
+320:   FUNC GLOBAL DEFAULT 12 png_write_chunk_end
+321:   FUNC GLOBAL DEFAULT 12 png_colorspace_set_ICC
+322:   FUNC GLOBAL DEFAULT 12 png_gamma_significant
+323:   OBJECT GLOBAL DEFAULT 15 png_sRGB_table
+324:   FUNC GLOBAL DEFAULT 12 png_write_hIST
+325:   FUNC GLOBAL DEFAULT 12 png_app_error
+326:   FUNC GLOBAL DEFAULT 12 png_write_finish_row
+327:   FUNC GLOBAL DEFAULT 12 png_write_pCAL
+328:   FUNC GLOBAL DEFAULT 12 png_free_default
+329:   FUNC GLOBAL DEFAULT 12 png_get_current_pass_numb
+330:   FUNC GLOBAL DEFAULT 12 png_check_fp_number
+331:   FUNC GLOBAL DEFAULT 12 png_set_crc_action
+332:   FUNC GLOBAL DEFAULT 12 png_set_write_fn
+333:   FUNC GLOBAL DEFAULT 12 png_handle_gAMA
+334:   FUNC GLOBAL DEFAULT 12 png_do_write_interlace
+335:   FUNC GLOBAL DEFAULT 12 png_get_sPLT
+336:   FUNC GLOBAL DEFAULT 12 png_free_data
+337:   FUNC GLOBAL DEFAULT 12 png_get_libpng_ver
+338:   FUNC GLOBAL DEFAULT 12 png_get_unknown_chunks
+339:   FUNC GLOBAL DEFAULT 12 png_malloc
+340:   FUNC GLOBAL DEFAULT 12 png_get_mem_ptr
+341:   FUNC GLOBAL DEFAULT 12 png_read_info
+342:   FUNC GLOBAL DEFAULT 12 png_set_bgr
+343:   FUNC GLOBAL DEFAULT 12 png_do_packswap
+344:   FUNC GLOBAL DEFAULT 12 png_write_IHDR
+345:   FUNC GLOBAL DEFAULT 12 png_do_strip_channel
+346:   FUNC GLOBAL DEFAULT 12 png_set_sPLT
+347:   NOTYPE GLOBAL DEFAULT ABS __bss_start
+348:   FUNC GLOBAL DEFAULT 12 png_push_save_buffer
+349:   FUNC GLOBAL DEFAULT 12 png_get_valid
+350:   FUNC GLOBAL DEFAULT 12 png_write_PLTE
+351:   FUNC GLOBAL DEFAULT 12 png_calculate_crc
+352:   FUNC GLOBAL DEFAULT 12 png_crc_error
+353:   FUNC GLOBAL DEFAULT 12 png_set_text_compression_
+354:   FUNC GLOBAL DEFAULT 12 png_set_swap_alpha
+355:   FUNC GLOBAL DEFAULT 12 png_get_user_width_max
+356:   FUNC GLOBAL DEFAULT 12 png_set_packing
+357:   FUNC GLOBAL DEFAULT 12 png_set_read_fn
+358:   FUNC GLOBAL DEFAULT 12 png_muldiv_warn
+359:   FUNC GLOBAL DEFAULT 12 png_get_pixel_aspect_rati
+360:   FUNC GLOBAL DEFAULT 12 png_set_filler
+361:   FUNC GLOBAL DEFAULT 12 png_image_write_to_memory
+362:   FUNC GLOBAL DEFAULT 12 png_set_write_status_fn
+363:   FUNC GLOBAL DEFAULT 12 png_info_init_3
+364:   FUNC GLOBAL DEFAULT 12 png_set_cHRM_fixed
+365:   FUNC GLOBAL DEFAULT 12 png_get_chunk_cache_max
+366:   FUNC GLOBAL DEFAULT 12 png_handle_cHRM
+367:   FUNC GLOBAL DEFAULT 12 png_icc_check_header
+368:   FUNC GLOBAL DEFAULT 12 png_read_rows
+369:   FUNC GLOBAL DEFAULT 12 __aeabi_uidiv
+370:   FUNC GLOBAL DEFAULT 12 png_chunk_benign_error
+371:   FUNC GLOBAL DEFAULT 12 png_set_sRGB_gAMA_and_cHR
+372:   FUNC GLOBAL DEFAULT 12 png_zalloc
+373:   FUNC GLOBAL DEFAULT 12 png_set_background
+374:   FUNC WEAK DEFAULT 12 __aeabi_ldiv0
+375:   FUNC GLOBAL DEFAULT 12 png_chunk_error
+376:   FUNC GLOBAL DEFAULT 12 png_set_add_alpha
+377:   FUNC GLOBAL DEFAULT 12 png_do_invert
+378:   FUNC GLOBAL DEFAULT 12 png_write_png
+379:   FUNC GLOBAL DEFAULT 12 png_free_jmpbuf
+380:   FUNC GLOBAL DEFAULT 12 png_get_y_pixels_per_mete
+381:   FUNC GLOBAL DEFAULT 12 png_push_fill_buffer
+382:   FUNC GLOBAL DEFAULT 12 png_colorspace_set_chroma
+383:   FUNC GLOBAL DEFAULT 12 png_get_gAMA_fixed
+384:   FUNC GLOBAL DEFAULT 12 png_create_read_struct
+385:   FUNC GLOBAL DEFAULT 12 png_read_finish_IDAT
+386:   FUNC GLOBAL DEFAULT 12 png_app_warning
+387:   FUNC GLOBAL DEFAULT 12 png_set_palette_to_rgb
+388:   FUNC GLOBAL DEFAULT 12 png_image_begin_read_from
+389:   FUNC GLOBAL DEFAULT 12 png_write_cHRM_fixed
+390:   FUNC GLOBAL DEFAULT 12 png_write_sPLT
+391:   FUNC GLOBAL DEFAULT 12 png_handle_oFFs
+392:   FUNC GLOBAL DEFAULT 12 png_set_gray_to_rgb
+393:   FUNC GLOBAL DEFAULT 12 png_malloc_default
+394:   FUNC GLOBAL DEFAULT 12 png_read_filter_row_avg3_
+395:   FUNC GLOBAL DEFAULT 12 png_process_data_skip
+396:   FUNC GLOBAL DEFAULT 12 png_get_tRNS
+397:   FUNC GLOBAL DEFAULT 12 png_set_filter
+398:   FUNC GLOBAL DEFAULT 12 png_set_tRNS
+399:   FUNC GLOBAL DEFAULT 12 png_get_y_offset_inches_f
+400:   FUNC GLOBAL DEFAULT 12 png_save_int_32
+401:   FUNC GLOBAL DEFAULT 12 png_do_swap
+402:   FUNC GLOBAL DEFAULT 12 png_do_bgr
+403:   FUNC GLOBAL DEFAULT 12 png_ascii_from_fixed
+404:   FUNC GLOBAL DEFAULT 12 png_set_scale_16
+405:   FUNC GLOBAL DEFAULT 12 png_set_sCAL_fixed
+406:   FUNC GLOBAL DEFAULT 12 png_set_benign_errors
+407:   FUNC GLOBAL DEFAULT 12 png_set_sig_bytes
+408:   FUNC GLOBAL DEFAULT 12 png_set_cHRM_XYZ_fixed
+409:   FUNC GLOBAL DEFAULT 12 png_get_error_ptr
+410:   FUNC GLOBAL DEFAULT 12 png_process_data
+411:   FUNC GLOBAL DEFAULT 12 png_create_info_struct
+412:   FUNC GLOBAL DEFAULT 12 png_get_gAMA
+413:   FUNC GLOBAL DEFAULT 12 png_get_rows
+414:   FUNC GLOBAL DEFAULT 12 png_push_have_end
+415:   FUNC GLOBAL DEFAULT 12 png_malloc_array
+416:   OBJECT GLOBAL DEFAULT 15 png_sRGB_base
+417:   FUNC GLOBAL DEFAULT 12 png_get_text
+418:   FUNC GLOBAL DEFAULT 12 png_set_swap
+419:   FUNC GLOBAL DEFAULT 12 png_convert_to_rfc1123
+420:   FUNC GLOBAL DEFAULT 12 png_get_y_offset_pixels
+421:   FUNC GLOBAL DEFAULT 12 png_get_int_32
+422:   FUNC GLOBAL DEFAULT 12 png_init_filter_functions
+423:   FUNC GLOBAL DEFAULT 12 png_set_gAMA
+424:   FUNC GLOBAL DEFAULT 12 png_set_rows
+425:   FUNC GLOBAL DEFAULT 12 png_calloc
+426:   FUNC GLOBAL DEFAULT 12 png_data_freer
+427:   FUNC GLOBAL DEFAULT 12 png_safe_error
+428:   FUNC GLOBAL DEFAULT 12 png_set_text
+429:   FUNC GLOBAL DEFAULT 12 png_reciprocal2
+430:   FUNC GLOBAL DEFAULT 12 png_set_strip_alpha
+431:   FUNC GLOBAL DEFAULT 12 png_convert_from_time_t
+432:   FUNC GLOBAL DEFAULT 12 png_colorspace_set_rgb_co
+433:   FUNC GLOBAL DEFAULT 12 png_push_have_row
+434:   FUNC GLOBAL DEFAULT 12 png_do_check_palette_inde
+435:   FUNC GLOBAL DEFAULT 12 png_destroy_gamma_table
+436:   FUNC GLOBAL DEFAULT 12 png_reciprocal
+437:   FUNC GLOBAL DEFAULT 12 png_safecat
+438:   FUNC GLOBAL DEFAULT 12 png_set_quantize
+439:   FUNC GLOBAL DEFAULT 12 png_read_filter_row_sub4_
+440:   FUNC GLOBAL DEFAULT 12 png_set_shift
+441:   FUNC GLOBAL DEFAULT 12 png_build_gamma_table
+442:   FUNC GLOBAL DEFAULT 12 png_get_x_offset_microns
+443:   FUNC GLOBAL DEFAULT 12 png_set_progressive_read_
+444:   FUNC GLOBAL DEFAULT 12 png_write_info
+445:   FUNC GLOBAL DEFAULT 12 png_set_unknown_chunk_loc
+446:   FUNC GLOBAL DEFAULT 12 png_get_image_width
+447:   FUNC GLOBAL DEFAULT 12 png_get_uint_16
+448:   FUNC GLOBAL DEFAULT 12 png_set_alpha_mode
+449:   FUNC GLOBAL DEFAULT 12 png_write_tRNS
+450:   FUNC GLOBAL DEFAULT 12 png_muldiv
+451:   FUNC GLOBAL DEFAULT 12 png_get_x_pixels_per_mete
+452:   FUNC GLOBAL DEFAULT 12 png_colorspace_set_sRGB
+453:   FUNC GLOBAL DEFAULT 12 png_get_interlace_type

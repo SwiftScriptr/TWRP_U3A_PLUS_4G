@@ -1,0 +1,269 @@
+ 0x0000000e (SONAME)                     Library soname: [libcutils.so]
+  
+Symbol   contains 265 entries:
+Num:   Type Bind Vis Ndx Name
+0:   NOTYPE LOCAL DEFAULT UND
+1:   FUNC GLOBAL DEFAULT UND __cxa_finalize@LIBC (2)
+2:   FUNC GLOBAL DEFAULT UND __cxa_atexit@LIBC (2)
+3:   FUNC GLOBAL DEFAULT UND __register_atfork@LIBC (2)
+4:   FUNC GLOBAL DEFAULT UND dl_iterate_phdr@LIBC (5)
+5:   FUNC GLOBAL DEFAULT UND __stack_chk_fail@LIBC (2)
+6:   OBJECT GLOBAL DEFAULT UND __stack_chk_guard@LIBC (2)
+7:   FUNC GLOBAL DEFAULT UND calloc@LIBC (2)
+8:   FUNC GLOBAL DEFAULT UND dladdr@LIBC (5)
+9:   FUNC GLOBAL DEFAULT UND free@LIBC (2)
+10:   FUNC GLOBAL DEFAULT UND isspace@LIBC (2)
+11:   FUNC GLOBAL DEFAULT UND strcmp@LIBC (2)
+12:   FUNC GLOBAL DEFAULT UND __aeabi_memclr@LIBC_N (3)
+13:   FUNC GLOBAL DEFAULT UND __android_log_print
+14:   FUNC GLOBAL DEFAULT UND __errno@LIBC (2)
+15:   FUNC GLOBAL DEFAULT UND __open_2@LIBC (2)
+16:   FUNC GLOBAL DEFAULT UND __read_chk@LIBC (2)
+17:   FUNC GLOBAL DEFAULT UND abort@LIBC (2)
+18:   FUNC GLOBAL DEFAULT UND asprintf@LIBC (2)
+19:   FUNC GLOBAL DEFAULT UND close@LIBC (2)
+20:   FUNC GLOBAL DEFAULT UND read@LIBC (2)
+21:   FUNC GLOBAL DEFAULT UND strcpy@LIBC (2)
+22:   FUNC GLOBAL DEFAULT UND strlen@LIBC (2)
+23:   FUNC GLOBAL DEFAULT UND strncmp@LIBC (2)
+24:   FUNC GLOBAL DEFAULT UND strnlen@LIBC (2)
+25:   FUNC GLOBAL DEFAULT UND __fgets_chk@LIBC (2)
+26:   FUNC GLOBAL DEFAULT UND atoi@LIBC (2)
+27:   FUNC GLOBAL DEFAULT UND bsearch@LIBC (2)
+28:   FUNC GLOBAL DEFAULT UND exit@LIBC (2)
+29:   FUNC GLOBAL DEFAULT UND fclose@LIBC (2)
+30:   FUNC GLOBAL DEFAULT UND fopen@LIBC (2)
+31:   FUNC GLOBAL DEFAULT UND fprintf@LIBC (2)
+32:   FUNC GLOBAL DEFAULT UND printf@LIBC (2)
+33:   FUNC GLOBAL DEFAULT UND qsort@LIBC (2)
+34:   FUNC GLOBAL DEFAULT UND realloc@LIBC (2)
+35:   OBJECT GLOBAL DEFAULT UND stderr@LIBC (2)
+36:   FUNC GLOBAL DEFAULT UND strdup@LIBC (2)
+37:   FUNC GLOBAL DEFAULT UND strerror@LIBC (2)
+38:   FUNC GLOBAL DEFAULT UND strtok@LIBC (2)
+39:   FUNC GLOBAL DEFAULT UND strtol@LIBC (2)
+40:   FUNC GLOBAL DEFAULT UND strtoll@LIBC (2)
+41:   FUNC GLOBAL DEFAULT UND strtoull@LIBC (2)
+42:   FUNC GLOBAL DEFAULT UND recvmsg@LIBC (2)
+43:   FUNC GLOBAL DEFAULT UND malloc@LIBC (2)
+44:   FUNC GLOBAL DEFAULT UND pthread_mutex_destroy@LIBC (2)
+45:   FUNC GLOBAL DEFAULT UND pthread_mutex_init@LIBC (2)
+46:   FUNC GLOBAL DEFAULT UND pthread_mutex_lock@LIBC (2)
+47:   FUNC GLOBAL DEFAULT UND fflush@LIBC (2)
+48:   FUNC GLOBAL DEFAULT UND pthread_mutex_unlock@LIBC (2)
+49:   FUNC GLOBAL DEFAULT UND syscall@LIBC (2)
+50:   FUNC GLOBAL DEFAULT UND lseek@LIBC (2)
+51:   FUNC GLOBAL DEFAULT UND __aeabi_memcpy@LIBC_N (3)
+52:   FUNC GLOBAL DEFAULT UND dup@LIBC (2)
+53:   OBJECT GLOBAL DEFAULT UND __sF@LIBC (2)
+54:   FUNC GLOBAL DEFAULT UND __aeabi_memmove@LIBC_N (3)
+55:   FUNC GLOBAL DEFAULT UND __android_log_buf_print
+56:   FUNC GLOBAL DEFAULT UND __cxa_guard_acquire
+57:   FUNC GLOBAL DEFAULT UND __cxa_guard_release
+58:   FUNC GLOBAL DEFAULT UND __vsnprintf_chk@LIBC (2)
+59:   FUNC GLOBAL DEFAULT UND __write_chk@LIBC_N (3)
+60:   FUNC GLOBAL DEFAULT UND access@LIBC (2)
+61:   FUNC GLOBAL DEFAULT UND getpid@LIBC (2)
+62:   FUNC GLOBAL DEFAULT UND gettid@LIBC (2)
+63:   FUNC GLOBAL DEFAULT UND prctl@LIBC (2)
+64:   FUNC GLOBAL DEFAULT UND pthread_once@LIBC (2)
+65:   FUNC GLOBAL DEFAULT UND strncpy@LIBC (2)
+66:   FUNC GLOBAL DEFAULT UND strsep@LIBC (2)
+67:   FUNC GLOBAL DEFAULT UND write@LIBC (2)
+68:   FUNC GLOBAL DEFAULT UND getsockname@LIBC (2)
+69:   FUNC GLOBAL DEFAULT UND pthread_getspecific@LIBC (2)
+70:   FUNC GLOBAL DEFAULT UND pthread_key_create@LIBC (2)
+71:   FUNC GLOBAL DEFAULT UND pthread_setspecific@LIBC (2)
+72:   FUNC GLOBAL DEFAULT UND fcntl@LIBC (2)
+73:   FUNC GLOBAL DEFAULT UND getenv@LIBC (2)
+74:   FUNC GLOBAL DEFAULT UND isalnum@LIBC (2)
+75:   FUNC GLOBAL DEFAULT UND readlink@LIBC (2)
+76:   FUNC GLOBAL DEFAULT UND __openat_2@LIBC (2)
+77:   FUNC GLOBAL DEFAULT UND chmod@LIBC (2)
+78:   FUNC GLOBAL DEFAULT UND chown@LIBC (2)
+79:   FUNC GLOBAL DEFAULT UND fstatat@LIBC (2)
+80:   FUNC GLOBAL DEFAULT UND lstat@LIBC (2)
+81:   FUNC GLOBAL DEFAULT UND mkdir@LIBC (2)
+82:   FUNC GLOBAL DEFAULT UND mkdirat@LIBC (2)
+83:   FUNC GLOBAL DEFAULT UND mkstemp@LIBC (2)
+84:   FUNC GLOBAL DEFAULT UND open@LIBC (2)
+85:   FUNC GLOBAL DEFAULT UND rename@LIBC (2)
+86:   FUNC GLOBAL DEFAULT UND sscanf@LIBC (2)
+87:   FUNC GLOBAL DEFAULT UND unlink@LIBC (2)
+88:   FUNC GLOBAL DEFAULT UND bind@LIBC (2)
+89:   OBJECT GLOBAL DEFAULT UND in6addr_any@LIBC_N (3)
+90:   FUNC GLOBAL DEFAULT UND listen@LIBC (2)
+91:   FUNC GLOBAL DEFAULT UND setsockopt@LIBC (2)
+92:   FUNC GLOBAL DEFAULT UND socket@LIBC (2)
+93:   FUNC GLOBAL DEFAULT UND __strcat_chk@LIBC (2)
+94:   FUNC GLOBAL DEFAULT UND connect@LIBC (2)
+95:   FUNC GLOBAL DEFAULT UND __FD_ISSET_chk@LIBC (2)
+96:   FUNC GLOBAL DEFAULT UND __FD_SET_chk@LIBC (2)
+97:   FUNC GLOBAL DEFAULT UND __aeabi_memcpy8@LIBC_N (3)
+98:   FUNC GLOBAL DEFAULT UND freeaddrinfo@LIBC (2)
+99:   FUNC GLOBAL DEFAULT UND getaddrinfo@LIBC (2)
+100:   FUNC GLOBAL DEFAULT UND getsockopt@LIBC (2)
+101:   FUNC GLOBAL DEFAULT UND select@LIBC (2)
+102:   FUNC GLOBAL DEFAULT UND writev@LIBC (2)
+103:   FUNC GLOBAL DEFAULT UND strchr@LIBC (2)
+104:   FUNC GLOBAL DEFAULT UND strlcpy@LIBC (2)
+105:   FUNC GLOBAL DEFAULT UND strndup@LIBC (2)
+106:   FUNC GLOBAL DEFAULT UND strtof@LIBC (2)
+107:   FUNC GLOBAL DEFAULT UND strtok_r@LIBC (2)
+108:   FUNC GLOBAL DEFAULT UND __aeabi_memclr8@LIBC_N (3)
+109:   FUNC GLOBAL DEFAULT UND __android_log_assert
+110:   FUNC GLOBAL DEFAULT UND __strlcpy_chk@LIBC (2)
+111:   FUNC GLOBAL DEFAULT UND fstat@LIBC (2)
+112:   FUNC GLOBAL DEFAULT UND ioctl@LIBC (2)
+113:   FUNC GLOBAL DEFAULT UND __strlen_chk@LIBC (2)
+114:   FUNC GLOBAL DEFAULT UND __system_property_foreach@LIBC (2)
+115:   FUNC GLOBAL DEFAULT UND __system_property_get@LIBC (2)
+116:   FUNC GLOBAL DEFAULT UND __system_property_read_ca@LIBC_O (4)
+117:   FUNC GLOBAL DEFAULT UND __system_property_set@LIBC (2)
+118:   FUNC GLOBAL DEFAULT UND strtoimax@LIBC (2)
+119:   FUNC GLOBAL DEFAULT UND __android_log_is_debuggab
+120:   FUNC GLOBAL DEFAULT 12 thread_store_set
+121:   OBJECT GLOBAL DEFAULT 23 resTrackInitDone
+122:   OBJECT GLOBAL DEFAULT 22 __for_testing_only__andro
+123:   FUNC GLOBAL DEFAULT 12 canned_fs_config
+124:   FUNC GLOBAL DEFAULT 12 ashmem_pin_region
+125:   FUNC GLOBAL DEFAULT 12 qtaguid_deleteTagData
+126:   FUNC GLOBAL DEFAULT 12 qtaguid_setPacifier
+127:   FUNC GLOBAL DEFAULT 12 uevent_kernel_recv
+128:   FUNC GLOBAL DEFAULT 12 native_handle_close
+129:   OBJECT GLOBAL DEFAULT 22 __for_testing_only__fs_co
+130:   FUNC GLOBAL DEFAULT 12 hashmapFree
+131:   FUNC GLOBAL DEFAULT 12 property_get_int32
+132:   FUNC GLOBAL DEFAULT 12 multiuser_get_shared_app_
+133:   FUNC GLOBAL DEFAULT 12 multiuser_get_app_id
+134:   FUNC GLOBAL DEFAULT 12 hashmapRemove
+135:   FUNC GLOBAL DEFAULT 12 qtaguid_resTrack
+136:   FUNC GLOBAL DEFAULT 12 android_set_ioprio
+137:   FUNC GLOBAL DEFAULT 12 socket_network_client
+138:   FUNC GLOBAL DEFAULT 12 str_parms_get_str
+139:   FUNC GLOBAL DEFAULT 12 atrace_update_tags
+140:   FUNC GLOBAL DEFAULT 12 hashmapMemoize
+141:   FUNC GLOBAL DEFAULT 12 config_load_file
+142:   FUNC GLOBAL DEFAULT 12 multiuser_get_uid
+143:   FUNC GLOBAL DEFAULT 12 socket_local_client_conne
+144:   OBJECT GLOBAL DEFAULT 23 atrace_is_ready
+145:   FUNC GLOBAL DEFAULT 12 atrace_set_debuggable
+146:   FUNC GLOBAL DEFAULT 12 config_str
+147:   FUNC GLOBAL DEFAULT 12 atrace_setup
+148:   OBJECT GLOBAL DEFAULT 22 atrace_marker_fd
+149:   FUNC GLOBAL DEFAULT 12 config_bool
+150:   FUNC GLOBAL DEFAULT 12 get_sched_policy_name
+151:   FUNC GLOBAL DEFAULT 12 set_sched_policy
+152:   FUNC GLOBAL DEFAULT 12 str_parms_dump
+153:   FUNC GLOBAL DEFAULT 12 socket_make_sockaddr_un
+154:   FUNC GLOBAL DEFAULT 12 thread_store_get
+155:   FUNC GLOBAL DEFAULT 12 multiuser_get_ext_cache_g
+156:   FUNC GLOBAL DEFAULT 12 socket_set_receive_timeou
+157:   FUNC GLOBAL DEFAULT 12 fs_write_atomic_int
+158:   FUNC GLOBAL DEFAULT 12 atrace_begin_body
+159:   FUNC GLOBAL DEFAULT 12 fs_prepare_dir_strict
+160:   FUNC GLOBAL DEFAULT 12 record_stream_free
+161:   FUNC GLOBAL DEFAULT 12 socket_local_server
+162:   FUNC GLOBAL DEFAULT 12 multiuser_get_shared_gid
+163:   FUNC GLOBAL DEFAULT 12 config_node
+164:   FUNC GLOBAL DEFAULT 12 klog_set_level
+165:   FUNC GLOBAL DEFAULT 12 config_find
+166:   FUNC GLOBAL DEFAULT 12 native_handle_init
+167:   FUNC GLOBAL DEFAULT 12 socket_network_client_tim
+168:   FUNC GLOBAL DEFAULT 12 str_parms_destroy
+169:   FUNC GLOBAL DEFAULT 12 strndup16to8
+170:   FUNC GLOBAL DEFAULT 12 android_memset32
+171:   FUNC GLOBAL DEFAULT 12 native_handle_create
+172:   FUNC GLOBAL DEFAULT 12 atrace_set_tracing_enable
+173:   FUNC GLOBAL DEFAULT 12 hashmapCountCollisions
+174:   FUNC GLOBAL DEFAULT 12 cpusets_enabled
+175:   OBJECT GLOBAL DEFAULT 22 atrace_enabled_tags
+176:   FUNC GLOBAL DEFAULT 12 uevent_kernel_multicast_u
+177:   FUNC GLOBAL DEFAULT 12 multiuser_get_ext_gid
+178:   FUNC GLOBAL DEFAULT 12 config_set
+179:   FUNC GLOBAL DEFAULT 12 property_get_bool
+180:   FUNC GLOBAL DEFAULT 12 atrace_async_begin_body
+181:   FUNC GLOBAL DEFAULT 12 fs_config
+182:   FUNC GLOBAL DEFAULT 12 fs_config_generate
+183:   FUNC GLOBAL DEFAULT 12 str_parms_add_float
+184:   FUNC GLOBAL DEFAULT 12 socket_get_local_port
+185:   FUNC GLOBAL DEFAULT 12 str_parms_has_key
+186:   FUNC GLOBAL DEFAULT 12 strdup8to16
+187:   NOTYPE GLOBAL DEFAULT ABS __bss_start
+188:   FUNC GLOBAL DEFAULT 12 hashmapIntHash
+189:   FUNC GLOBAL DEFAULT 12 get_sched_policy
+190:   FUNC GLOBAL DEFAULT 12 str_parms_create
+191:   FUNC GLOBAL DEFAULT 12 socket_peer_is_trusted
+192:   FUNC GLOBAL DEFAULT 12 str_parms_get_int
+193:   FUNC GLOBAL DEFAULT 12 property_list
+194:   FUNC GLOBAL DEFAULT 12 fs_read_atomic_int
+195:   FUNC GLOBAL DEFAULT 12 hashmapCreate
+196:   FUNC GLOBAL DEFAULT 12 str_parms_to_str
+197:   FUNC GLOBAL DEFAULT 12 ashmem_set_prot_region
+198:   FUNC GLOBAL DEFAULT 12 socket_close
+199:   FUNC GLOBAL DEFAULT 12 klog_writev
+200:   FUNC GLOBAL DEFAULT 12 hashmapPut
+201:   FUNC GLOBAL DEFAULT 12 native_handle_delete
+202:   FUNC GLOBAL DEFAULT 12 fs_prepare_dir
+203:   FUNC GLOBAL DEFAULT 12 fs_prepare_file_strict
+204:   FUNC GLOBAL DEFAULT 12 schedboost_enabled
+205:   FUNC GLOBAL DEFAULT 12 android_get_control_file
+206:   FUNC GLOBAL DEFAULT 12 str_parms_add_str
+207:   FUNC GLOBAL DEFAULT 12 ashmem_unpin_region
+208:   FUNC GLOBAL DEFAULT 12 uevent_open_socket
+209:   FUNC GLOBAL DEFAULT 12 str_parms_create_str
+210:   FUNC GLOBAL DEFAULT 12 str_parms_del
+211:   FUNC GLOBAL DEFAULT 12 socket_send_buffers
+212:   FUNC GLOBAL DEFAULT 12 partition_wiped
+213:   FUNC GLOBAL DEFAULT 12 atrace_int64_body
+214:   FUNC GLOBAL DEFAULT 12 hashmapLock
+215:   FUNC GLOBAL DEFAULT 12 strcpylen8to16
+216:   FUNC GLOBAL DEFAULT 12 load_canned_fs_config
+217:   FUNC GLOBAL DEFAULT 12 ashmem_create_region
+218:   FUNC GLOBAL DEFAULT 12 qtaguid_tagSocket
+219:   FUNC GLOBAL DEFAULT 12 atrace_int_body
+220:   NOTYPE GLOBAL DEFAULT ABS _end
+221:   FUNC GLOBAL DEFAULT 12 set_cpuset_policy
+222:   FUNC GLOBAL DEFAULT 12 hashmapGet
+223:   FUNC GLOBAL DEFAULT 12 qtaguid_setCounterSet
+224:   FUNC GLOBAL DEFAULT 12 multiuser_get_user_id
+225:   FUNC GLOBAL DEFAULT 12 str_parms_get_float
+226:   FUNC GLOBAL DEFAULT 12 property_set
+227:   FUNC GLOBAL DEFAULT 12 strnlen16to8
+228:   FUNC GLOBAL DEFAULT 12 android_reboot
+229:   NOTYPE GLOBAL DEFAULT ABS _edata
+230:   FUNC GLOBAL DEFAULT 12 hashmapContainsKey
+231:   FUNC GLOBAL DEFAULT 12 hashmapIntEquals
+232:   FUNC GLOBAL DEFAULT 12 load_file
+233:   FUNC GLOBAL DEFAULT 12 record_stream_new
+234:   FUNC GLOBAL DEFAULT 12 native_handle_clone
+235:   FUNC GLOBAL DEFAULT 12 qtaguid_untagSocket
+236:   FUNC GLOBAL DEFAULT 12 hashmapSize
+237:   FUNC GLOBAL DEFAULT 12 socket_local_client
+238:   FUNC GLOBAL DEFAULT 12 hashmapCurrentCapacity
+239:   FUNC GLOBAL DEFAULT 12 hashmapForEach
+240:   FUNC GLOBAL DEFAULT 12 property_get_int64
+241:   FUNC GLOBAL DEFAULT 12 fs_mkdirs
+242:   FUNC GLOBAL DEFAULT 12 android_get_control_socke
+243:   FUNC GLOBAL DEFAULT 12 record_stream_get_next
+244:   FUNC GLOBAL DEFAULT 12 strncpy16to8
+245:   FUNC GLOBAL DEFAULT 12 ashmem_get_size_region
+246:   FUNC GLOBAL DEFAULT 12 socket_local_server_bind
+247:   FUNC GLOBAL DEFAULT 12 strlen8to16
+248:   FUNC GLOBAL DEFAULT 12 config_free
+249:   FUNC GLOBAL DEFAULT 12 android_memset16
+250:   FUNC GLOBAL DEFAULT 12 config_load
+251:   FUNC GLOBAL DEFAULT 12 hashmapUnlock
+252:   FUNC GLOBAL DEFAULT 12 uevent_kernel_multicast_r
+253:   FUNC GLOBAL DEFAULT 12 atrace_async_end_body
+254:   FUNC GLOBAL DEFAULT 12 multiuser_get_cache_gid
+255:   FUNC GLOBAL DEFAULT 12 hashmapHash
+256:   FUNC GLOBAL DEFAULT 12 socket_inaddr_any_server
+257:   FUNC GLOBAL DEFAULT 12 str_parms_add_int
+258:   FUNC GLOBAL DEFAULT 12 klog_write
+259:   FUNC GLOBAL DEFAULT 12 android_get_ioprio
+260:   OBJECT GLOBAL DEFAULT 22 __for_testing_only__andro
+261:   FUNC GLOBAL DEFAULT 12 strcpy8to16
+262:   FUNC GLOBAL DEFAULT 12 ashmem_valid
+263:   FUNC GLOBAL DEFAULT 12 atrace_end_body
+264:   FUNC GLOBAL DEFAULT 12 property_get

@@ -1,0 +1,2 @@
+/home/ubuntu/twrp/out/target/product/U3A_PLUS_4G/obj/STATIC_LIBRARIES/libpixelflinger_twrp_intermediates/t32cb16blend.o: \
+  system/core/libpixelflinger/t32cb16blend.S

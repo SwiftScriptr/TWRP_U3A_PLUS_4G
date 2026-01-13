@@ -1,0 +1,12 @@
+__aeabi_idiv
+__aeabi_idiv0
+__aeabi_idivmod
+__aeabi_ldiv0
+__aeabi_uidiv
+__aeabi_uidivmod
+__bss_start
+__divsi3
+__udivsi3
+_edata
+_end
+main
